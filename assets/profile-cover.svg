@@ -1,47 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="390" viewBox="0 0 1280 390" role="img" aria-labelledby="title desc">
-<title id="title">Kunal Dixit — Software Developer</title>
-<desc id="desc">A refined developer portfolio banner with editorial typography and a product architecture illustration.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="t d">
+<title id="t">Kunal Dixit — Backend and Full-Stack Developer</title>
+<desc id="d">Premium dark developer profile hero focused on backend engineering, systems and product development.</desc>
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1019"/><stop offset=".58" stop-color="#111C2B"/><stop offset="1" stop-color="#17283A"/></linearGradient>
-  <radialGradient id="glow" cx=".86" cy=".28" r=".72"><stop offset="0" stop-color="#536FA7" stop-opacity=".33"/><stop offset="1" stop-color="#536FA7" stop-opacity="0"/></radialGradient>
-  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1.4" cy="1.4" r="1" fill="#A9B9D2" opacity=".19"/></pattern>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#090B10"/><stop offset=".58" stop-color="#0E121A"/><stop offset="1" stop-color="#171329"/></linearGradient>
+ <radialGradient id="violet" cx=".82" cy=".42" r=".62"><stop stop-color="#8B5CF6" stop-opacity=".20"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></radialGradient>
+ <radialGradient id="cyan" cx=".72" cy=".82" r=".45"><stop stop-color="#22D3EE" stop-opacity=".10"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity=".035"/></pattern>
 </defs>
-<rect width="1280" height="390" fill="url(#bg)"/>
-<rect width="1280" height="390" fill="url(#glow)"/>
-<rect x="0" y="0" width="1280" height="390" fill="url(#dots)" opacity=".44"/>
-<rect x="56" y="52" width="5" height="27" rx="2.5" fill="#FF8B68"/>
-<text x="78" y="71" fill="#AEBBD0" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="13" letter-spacing="3">SOFTWARE ENGINEERING · INDIA</text>
-<text x="52" y="177" fill="#F5F2EA" font-family="DM Serif Display, Georgia, serif" font-size="92" letter-spacing="-2.5">Kunal Dixit</text>
-<text x="58" y="224" fill="#A9C0F4" font-family="Space Grotesk, Trebuchet MS, sans-serif" font-size="24" font-weight="600" letter-spacing=".3">Backend &amp; Full-Stack Developer</text>
-<text x="58" y="267" fill="#D1D7DE" font-family="Space Grotesk, Trebuchet MS, sans-serif" font-size="17">I turn real workflows into software people can rely on.</text>
-<line x1="58" y1="305" x2="675" y2="305" stroke="#59697D" stroke-opacity=".62"/>
-<text x="58" y="340" fill="#F5F2EA" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12" letter-spacing="1.8">PYTHON</text>
-<circle cx="143" cy="336" r="3" fill="#FF8B68"/>
-<text x="160" y="340" fill="#F5F2EA" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12" letter-spacing="1.8">FASTAPI</text>
-<circle cx="254" cy="336" r="3" fill="#FF8B68"/>
-<text x="271" y="340" fill="#F5F2EA" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12" letter-spacing="1.8">POSTGRESQL</text>
-<circle cx="401" cy="336" r="3" fill="#FF8B68"/>
-<text x="418" y="340" fill="#F5F2EA" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12" letter-spacing="1.8">JAVASCRIPT</text>
-<!-- System sketch -->
-<g transform="translate(756 62)">
-  <circle cx="224" cy="124" r="138" fill="#5B79B4" opacity=".08"/>
-  <circle cx="224" cy="124" r="112" fill="none" stroke="#6E86B1" stroke-opacity=".22" stroke-dasharray="3 8"/>
-  <path d="M80 123H165M283 123H366M224 52V18M224 196V232" stroke="#8197BD" stroke-opacity=".72" stroke-width="1.6"/>
-  <path d="M165 123L177 116V130Z M283 123L271 116V130Z" fill="#FF8B68"/>
-  <rect x="144" y="89" width="160" height="68" rx="13" fill="#FF8B68"/>
-  <text x="224" y="117" text-anchor="middle" fill="#182231" font-family="Space Grotesk, Trebuchet MS, sans-serif" font-size="15" font-weight="800" letter-spacing="1">APPLICATION</text>
-  <text x="224" y="137" text-anchor="middle" fill="#28374A" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10">LOGIC / APIs</text>
-  <rect x="8" y="92" width="122" height="62" rx="10" fill="#22344A"/>
-  <text x="69" y="117" text-anchor="middle" fill="#F5F2EA" font-family="Space Grotesk, Trebuchet MS, sans-serif" font-size="12" font-weight="700">PRODUCT UI</text>
-  <text x="69" y="135" text-anchor="middle" fill="#AAB9CE" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="9">INTERACTION</text>
-  <rect x="318" y="92" width="122" height="62" rx="10" fill="#22344A"/>
-  <text x="379" y="117" text-anchor="middle" fill="#F5F2EA" font-family="Space Grotesk, Trebuchet MS, sans-serif" font-size="12" font-weight="700">DATA LAYER</text>
-  <text x="379" y="135" text-anchor="middle" fill="#AAB9CE" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="9">PERSISTENCE</text>
-  <rect x="161" y="-4" width="126" height="45" rx="9" fill="#1E2D40"/>
-  <text x="224" y="23" text-anchor="middle" fill="#C4D1E6" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" letter-spacing="1">AUTH / RULES</text>
-  <rect x="161" y="207" width="126" height="45" rx="9" fill="#1E2D40"/>
-  <text x="224" y="234" text-anchor="middle" fill="#C4D1E6" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" letter-spacing="1">OBSERVABILITY</text>
-  <circle cx="224" cy="123" r="5" fill="#FFF1DF"/>
+<rect width="1280" height="420" fill="url(#bg)"/>
+<rect width="1280" height="420" fill="url(#violet)"/>
+<rect width="1280" height="420" fill="url(#cyan)"/>
+<rect width="1280" height="420" fill="url(#grid)"/>
+
+<text x="66" y="70" fill="#22D3EE" font-family="IBM Plex Mono,monospace" font-size="11" letter-spacing="3">KUNAL9608 / PROFILE</text>
+<text x="66" y="151" fill="#F5F7FA" font-family="Sora,Arial,sans-serif" font-size="67" font-weight="700" letter-spacing="-2">Kunal Dixit</text>
+<text x="70" y="192" fill="#B8C0CC" font-family="Sora,Arial,sans-serif" font-size="18" font-weight="500">Backend-focused developer building products that actually ship.</text>
+
+<rect x="68" y="230" width="7" height="7" rx="3.5" fill="#8B5CF6"/>
+<text x="89" y="237" fill="#E6E8EC" font-family="Sora,Arial,sans-serif" font-size="13">Python · FastAPI · PostgreSQL · JavaScript · Docker</text>
+
+<text x="68" y="292" fill="#6F7785" font-family="IBM Plex Mono,monospace" font-size="10" letter-spacing="1.7">BACKEND</text>
+<text x="175" y="292" fill="#6F7785" font-family="IBM Plex Mono,monospace" font-size="10" letter-spacing="1.7">FULL-STACK</text>
+<text x="301" y="292" fill="#6F7785" font-family="IBM Plex Mono,monospace" font-size="10" letter-spacing="1.7">SYSTEMS</text>
+<text x="397" y="292" fill="#6F7785" font-family="IBM Plex Mono,monospace" font-size="10" letter-spacing="1.7">SECURITY</text>
+
+<line x1="68" y1="320" x2="610" y2="320" stroke="#FFFFFF" stroke-opacity=".08"/>
+<text x="68" y="351" fill="#8E97A6" font-family="IBM Plex Mono,monospace" font-size="10">B.TECH CSE · SARALA BIRLA UNIVERSITY · INDIA</text>
+
+<g transform="translate(775 76)">
+ <rect x="0" y="0" width="418" height="270" rx="24" fill="#0D1118" fill-opacity=".82"/>
+ <text x="28" y="34" fill="#7D8795" font-family="IBM Plex Mono,monospace" font-size="10" letter-spacing="2">PRODUCT FLOW</text>
+ <circle cx="38" cy="77" r="6" fill="#22D3EE"/>
+ <text x="58" y="82" fill="#F0F2F5" font-family="Sora,Arial,sans-serif" font-size="14" font-weight="600">Interface</text>
+ <line x1="160" y1="77" x2="202" y2="77" stroke="#3D4653" stroke-width="2"/>
+ <circle cx="214" cy="77" r="6" fill="#8B5CF6"/>
+ <text x="234" y="82" fill="#F0F2F5" font-family="Sora,Arial,sans-serif" font-size="14" font-weight="600">API</text>
+ <line x1="274" y1="77" x2="316" y2="77" stroke="#3D4653" stroke-width="2"/>
+ <circle cx="328" cy="77" r="6" fill="#22D3EE"/>
+ <text x="348" y="82" fill="#F0F2F5" font-family="Sora,Arial,sans-serif" font-size="14" font-weight="600">Data</text>
+
+ <rect x="28" y="112" width="362" height="54" rx="14" fill="#141A24"/>
+ <text x="48" y="135" fill="#7D8795" font-family="IBM Plex Mono,monospace" font-size="9">01</text>
+ <text x="82" y="136" fill="#DDE2E9" font-family="Sora,Arial,sans-serif" font-size="12">Auth · business logic · validation</text>
+ <text x="82" y="153" fill="#6F7785" font-family="IBM Plex Mono,monospace" font-size="9">RELIABLE BY DESIGN</text>
+
+ <rect x="28" y="178" width="362" height="54" rx="14" fill="#141A24"/>
+ <text x="48" y="201" fill="#7D8795" font-family="IBM Plex Mono,monospace" font-size="9">02</text>
+ <text x="82" y="202" fill="#DDE2E9" font-family="Sora,Arial,sans-serif" font-size="12">Database · cache · integrations</text>
+ <text x="82" y="219" fill="#6F7785" font-family="IBM Plex Mono,monospace" font-size="9">BUILT TO OPERATE</text>
+
+ <text x="28" y="252" fill="#22D3EE" font-family="IBM Plex Mono,monospace" font-size="9" letter-spacing="1.2">BUILD · TEST · SHIP</text>
 </g>
-<text x="755" y="349" fill="#AEBBD0" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" letter-spacing="2">THOUGHTFUL SYSTEMS. USEFUL PRODUCTS.</text>
 </svg>
