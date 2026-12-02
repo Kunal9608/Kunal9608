@@ -32,25 +32,36 @@ I’m currently pursuing **B.Tech in Computer Science & Engineering (Lateral Ent
 
 ---
 
-## The stack, without the badge wall.
+## The stack
 
-**Languages**  
-`Python` · `JavaScript` · `SQL`
+Tools I use across product work, backend services, data and deployment.
 
-**Backend**  
-`FastAPI` · `REST APIs` · `Node.js` · `Express` · `Pydantic`
+<div align="center">
 
-**Data**  
-`PostgreSQL` · `MySQL` · `SQLite` · `Redis`
+<img src="./assets/toolkit-panel.svg" width="100%" alt="Engineering toolkit: languages, backend APIs, databases, frontend, developer tools and additional technologies">
 
-**Frontend**  
-`HTML` · `CSS` · `JavaScript` · `Vite`
+</div>
 
-**Engineering**  
-`Docker` · `Git` · `GitHub` · `Linux` · `Postman`
+---
 
-**Other**  
-`OpenCV` · `Dlib` · `PyTeal` · `Algorand SDK`
+## GitHub activity
+
+A live snapshot of what’s happening across my public work.
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Kunal9608&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github&bg_color=101A29&title_color=E7A47F&text_color=E4E8EF&icon_color=9CCBF0" alt="Kunal's GitHub statistics">
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kunal9608&layout=compact&hide_border=true&langs_count=8&bg_color=101A29&title_color=E7A47F&text_color=E4E8EF" alt="Most used languages">
+
+<br><br>
+
+<img width="72%" src="https://streak-stats.demolab.com?user=Kunal9608&hide_border=true&background=101A29&ring=E7A47F&fire=E7A47F&currStreakLabel=E7A47F&sideLabels=CAD3DF&sideNums=F4F1EA&currStreakNum=F4F1EA&dates=8E9AAD" alt="GitHub contribution streak">
+
+<br><br>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Kunal9608&bg_color=101A29&color=CAD3DF&line=E7A47F&point=9CCBF0&area=true&hide_border=true" alt="GitHub contribution activity graph">
+
+</div>
 
 ---
 
