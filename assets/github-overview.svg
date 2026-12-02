@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="t d">
+<title id="t">Kunal Dixit — GitHub overview</title><desc id="d">Repository-hosted GitHub profile statistics, refreshed automatically by GitHub Actions.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101A29"/><stop offset="1" stop-color="#192A40"/></linearGradient><radialGradient id="glow"><stop stop-color="#7694C7" stop-opacity=".14"/><stop offset="1" stop-color="#7694C7" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="420" rx="20" fill="url(#bg)"/><ellipse cx="1090" cy="0" rx="420" ry="260" fill="url(#glow)"/>
+<text x="36" y="44" fill="#9EACC0" font-family="monospace" font-size="11" letter-spacing="2.2">GITHUB / PUBLIC PROFILE</text>
+<text x="1160" y="44" text-anchor="end" fill="#9EACC0" font-family="monospace" font-size="10">LIVE DATA · DAILY REFRESH</text>
+<text x="36" y="83" fill="#F4F1EA" font-family="Georgia,serif" font-size="31">The work, in numbers.</text>
+<g font-family="Arial,sans-serif">
+<rect x="36" y="108" width="265" height="119" rx="16" fill="#182437"/><rect x="56" y="129" width="4" height="49" rx="2" fill="#E7A47F"/><text x="77" y="145" fill="#9EACC0" font-size="11" letter-spacing="1.4">PUBLIC REPOSITORIES</text><text x="76" y="190" fill="#F4F1EA" font-size="39" font-weight="700">···</text><text x="77" y="211" fill="#AEBACB" font-size="11">Fetching public profile data</text>
+<rect x="334" y="108" width="265" height="119" rx="16" fill="#182437"/><rect x="354" y="129" width="4" height="49" rx="2" fill="#9CCBF0"/><text x="375" y="145" fill="#9EACC0" font-size="11" letter-spacing="1.4">STARS RECEIVED</text><text x="374" y="190" fill="#F4F1EA" font-size="39" font-weight="700">···</text><text x="375" y="211" fill="#AEBACB" font-size="11">Across public repositories</text>
+<rect x="632" y="108" width="265" height="119" rx="16" fill="#182437"/><rect x="652" y="129" width="4" height="49" rx="2" fill="#8FD3C7"/><text x="673" y="145" fill="#9EACC0" font-size="11" letter-spacing="1.4">FORKS</text><text x="672" y="190" fill="#F4F1EA" font-size="39" font-weight="700">···</text><text x="673" y="211" fill="#AEBACB" font-size="11">Across public repositories</text>
+<rect x="930" y="108" width="265" height="119" rx="16" fill="#182437"/><rect x="950" y="129" width="4" height="49" rx="2" fill="#C8B4E6"/><text x="971" y="145" fill="#9EACC0" font-size="11" letter-spacing="1.4">FOLLOWERS</text><text x="970" y="190" fill="#F4F1EA" font-size="39" font-weight="700">···</text><text x="971" y="211" fill="#AEBACB" font-size="11">GitHub community</text>
+</g>
+<text x="38" y="278" fill="#F4F1EA" font-family="Arial,sans-serif" font-size="17" font-weight="700">Languages across public repositories</text>
+<text x="1160" y="278" text-anchor="end" fill="#9EACC0" font-family="monospace" font-size="10">PRIMARY LANGUAGE</text>
+<rect x="38" y="299" width="1124" height="86" rx="12" fill="#202F43"/>
+<text x="600" y="350" text-anchor="middle" fill="#AEBACB" font-family="Arial,sans-serif" font-size="14">Language breakdown is being prepared by the first profile refresh.</text>
+<text x="38" y="405" fill="#7F91A8" font-family="monospace" font-size="9" letter-spacing="1.2">GENERATED FROM PUBLIC GITHUB DATA · REFRESHED AUTOMATICALLY</text>
+</svg>
