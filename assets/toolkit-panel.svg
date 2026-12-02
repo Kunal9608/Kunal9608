@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="410" viewBox="0 0 1200 410" role="img" aria-labelledby="t d">
+<title id="t">Kunal Dixit — Engineering toolkit</title>
+<desc id="d">A six-part overview of languages, backend APIs, data, frontend, engineering tools, and other technical interests.</desc>
+<defs>
+  <linearGradient id="base" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0C1421"/><stop offset="1" stop-color="#172338"/></linearGradient>
+  <radialGradient id="ambient"><stop stop-color="#708DBB" stop-opacity=".14"/><stop offset="1" stop-color="#708DBB" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="410" rx="20" fill="url(#base)"/>
+<ellipse cx="900" cy="0" rx="420" ry="270" fill="url(#ambient)"/>
+<text x="36" y="43" fill="#9FB0C8" font-family="IBM Plex Mono,monospace" font-size="11" letter-spacing="2.3">THE TOOLKIT</text>
+<text x="1160" y="43" fill="#D58C68" font-family="IBM Plex Mono,monospace" font-size="10" text-anchor="end" letter-spacing="1.5">TOOLS I BUILD WITH</text>
+
+<!-- Row 1 -->
+<rect x="30" y="68" width="360" height="142" rx="15" fill="#1B2A3D"/>
+<circle cx="64" cy="104" r="15" fill="#D58C68"/><text x="64" y="109" text-anchor="middle" fill="#182231" font-family="IBM Plex Mono,monospace" font-size="11" font-weight="700">01</text>
+<text x="92" y="108" fill="#F2F0EA" font-family="Space Grotesk,Trebuchet MS,sans-serif" font-size="18" font-weight="700">Languages</text>
+<text x="56" y="153" fill="#D8DFE8" font-family="IBM Plex Mono,monospace" font-size="14">Python  ·  JavaScript</text>
+<text x="56" y="178" fill="#D8DFE8" font-family="IBM Plex Mono,monospace" font-size="14">SQL</text>
+
+<rect x="420" y="68" width="360" height="142" rx="15" fill="#1D3041"/>
+<circle cx="454" cy="104" r="15" fill="#83B7D5"/><text x="454" y="109" text-anchor="middle" fill="#142335" font-family="IBM Plex Mono,monospace" font-size="11" font-weight="700">02</text>
+<text x="482" y="108" fill="#F2F0EA" font-family="Space Grotesk,Trebuchet MS,sans-serif" font-size="18" font-weight="700">Backend &amp; APIs</text>
+<text x="446" y="153" fill="#D8DFE8" font-family="IBM Plex Mono,monospace" font-size="13">FastAPI · REST · Node.js</text>
+<text x="446" y="178" fill="#D8DFE8" font-family="IBM Plex Mono,monospace" font-size="13">Express · Pydantic</text>
+
+<rect x="810" y="68" width="360" height="142" rx="15" fill="#29283E"/>
+<circle cx="844" cy="104" r="15" fill="#BCA7DD"/><text x="844" y="109" text-anchor="middle" fill="#29243D" font-family="IBM Plex Mono,monospace" font-size="11" font-weight="700">03</text>
+<text x="872" y="108" fill="#F2F0EA" font-family="Space Grotesk,Trebuchet MS,sans-serif" font-size="18" font-weight="700">Data &amp; Infrastructure</text>
+<text x="836" y="153" fill="#E2DCEB" font-family="IBM Plex Mono,monospace" font-size="13">PostgreSQL · MySQL</text>
+<text x="836" y="178" fill="#E2DCEB" font-family="IBM Plex Mono,monospace" font-size="13">SQLite · Redis · Docker</text>
+
+<!-- Row 2 -->
+<rect x="30" y="230" width="360" height="142" rx="15" fill="#242D3D"/>
+<circle cx="64" cy="266" r="15" fill="#91C4B7"/><text x="64" y="271" text-anchor="middle" fill="#18312C" font-family="IBM Plex Mono,monospace" font-size="11" font-weight="700">04</text>
+<text x="92" y="270" fill="#F2F0EA" font-family="Space Grotesk,Trebuchet MS,sans-serif" font-size="18" font-weight="700">Frontend</text>
+<text x="56" y="315" fill="#D8E4E0" font-family="IBM Plex Mono,monospace" font-size="14">HTML · CSS · JavaScript</text>
+<text x="56" y="340" fill="#D8E4E0" font-family="IBM Plex Mono,monospace" font-size="14">Vite</text>
+
+<rect x="420" y="230" width="360" height="142" rx="15" fill="#302C3B"/>
+<circle cx="454" cy="266" r="15" fill="#D7A58C"/><text x="454" y="271" text-anchor="middle" fill="#33251F" font-family="IBM Plex Mono,monospace" font-size="11" font-weight="700">05</text>
+<text x="482" y="270" fill="#F2F0EA" font-family="Space Grotesk,Trebuchet MS,sans-serif" font-size="18" font-weight="700">Developer Tools</text>
+<text x="446" y="315" fill="#E6DED8" font-family="IBM Plex Mono,monospace" font-size="14">Git · GitHub · Linux</text>
+<text x="446" y="340" fill="#E6DED8" font-family="IBM Plex Mono,monospace" font-size="14">Postman</text>
+
+<rect x="810" y="230" width="360" height="142" rx="15" fill="#25313F"/>
+<circle cx="844" cy="266" r="15" fill="#D9C58E"/><text x="844" y="271" text-anchor="middle" fill="#332C1F" font-family="IBM Plex Mono,monospace" font-size="11" font-weight="700">06</text>
+<text x="872" y="270" fill="#F2F0EA" font-family="Space Grotesk,Trebuchet MS,sans-serif" font-size="18" font-weight="700">Beyond the Stack</text>
+<text x="836" y="315" fill="#E5E0D2" font-family="IBM Plex Mono,monospace" font-size="13">OpenCV · Dlib · PyTeal</text>
+<text x="836" y="340" fill="#E5E0D2" font-family="IBM Plex Mono,monospace" font-size="13">Algorand SDK</text>
+</svg>
