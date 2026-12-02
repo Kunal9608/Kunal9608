@@ -34,7 +34,7 @@
  <text x="62" y="408" fill="#22D3EE" font-family="IBM Plex Mono,monospace" font-size="9" letter-spacing="1.7">03 · COMPUTER VISION</text>
  <text x="62" y="450" fill="#F5F7FA" font-family="Sora,Arial,sans-serif" font-size="25" font-weight="700">Markify</text>
  <text x="62" y="480" fill="#A9B2BF" font-family="Sora,Arial,sans-serif" font-size="12">Biometric attendance with live capture, liveness and admin tooling.</text>
- <text x="62" y="526" fill="#E2E5EA" font-family="IBM Plex Mono,monospace" font-size="9">FASTAPI · DLİB · OPENCV</text>
+ <text x="62" y="526" fill="#E2E5EA" font-family="IBM Plex Mono,monospace" font-size="9">FASTAPI · DLIB · OPENCV</text>
  <text x="62" y="580" fill="#687383" font-family="IBM Plex Mono,monospace" font-size="9">ATTENDANCE · ENROLMENT · ADMIN</text>
  <circle cx="363" cy="407" r="4" fill="#22D3EE"/>
 </g>
