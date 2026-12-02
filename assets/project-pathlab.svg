@@ -1,23 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-labelledby="t d">
-<title id="t">PathLab OS</title><desc id="d">A laboratory workflow, connected end to end.</desc>
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0C1B25"/><stop offset="1" stop-color="#153747"/></linearGradient><pattern id="p" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#FFFFFF" opacity=".09"/></pattern></defs>
-<rect width="1200" height="240" fill="url(#g)"/><rect width="1200" height="240" fill="url(#p)"/>
-<path d="M0 0h10v240H0z" fill="#5BD1C7"/>
-<text x="54" y="54" fill="#5BD1C7" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12" letter-spacing="2.6">01  /  OPERATIONS SOFTWARE</text>
-<text x="50" y="123" fill="#F5F1EA" font-family="DM Serif Display, Georgia, serif" font-size="52" letter-spacing="-1.2">PathLab OS</text>
-<text x="54" y="162" fill="#D5D7D9" font-family="Space Grotesk, Trebuchet MS, sans-serif" font-size="17">A laboratory workflow, connected end to end.</text>
-<text x="54" y="205" fill="#AEB7C2" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" letter-spacing="1.4">SELECTED PROJECT  /  01</text>
-<g transform="translate(760 36)">
-      <path d="M88 85H176M244 85H332" stroke="#5BD1C7" stroke-width="2.5" opacity=".8"/>
-      <path d="M166 85l-10 -7v14zM254 85l-10 -7v14z" fill="#5BD1C7"/>
-      <rect x="0" y="48" width="112" height="78" rx="13" fill="#173E4D"/>
-      <rect x="132" y="48" width="112" height="78" rx="13" fill="#20606A"/>
-      <rect x="264" y="48" width="112" height="78" rx="13" fill="#5BD1C7"/>
-      <circle cx="25" cy="73" r="7" fill="#A6EEE5"/><path d="M20 95h52M20 105h37" stroke="#B4D0D4" stroke-width="4" stroke-linecap="round"/>
-      <path d="M153 70h28v28h-28zM159 77h16M159 84h16M159 91h10" fill="none" stroke="#D5F6F0" stroke-width="2" stroke-linecap="round"/>
-      <path d="M292 69h22v28h-22zM296 76h14M296 83h14M296 90h8" fill="none" stroke="#09212A" stroke-width="2" stroke-linecap="round"/>
-      <text x="56" y="148" text-anchor="middle" fill="#C6D9DC" font-family="IBM Plex Mono, monospace" font-size="10">PATIENT</text>
-      <text x="188" y="148" text-anchor="middle" fill="#C6D9DC" font-family="IBM Plex Mono, monospace" font-size="10">TESTS</text>
-      <text x="320" y="148" text-anchor="middle" fill="#C6D9DC" font-family="IBM Plex Mono, monospace" font-size="10">REPORT</text>
-    </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="t d">
+<title id="t">PathLab OS</title><desc id="d">Laboratory operations, connected end to end.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0B1721"/><stop offset="1" stop-color="#173C49"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#42C7B8" stop-opacity=".25"/><stop offset="1" stop-color="#42C7B8" stop-opacity="0"/></radialGradient>
+ <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#DDFBF6" opacity=".11"/></pattern>
+</defs>
+<rect width="1200" height="260" fill="url(#bg)"/><ellipse cx="1010" cy="122" rx="320" ry="240" fill="url(#glow)"/><rect width="1200" height="260" fill="url(#dots)" opacity=".55"/>
+<text x="62" y="52" fill="#67D8CB" font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="2.5">01  /  OPERATIONS SOFTWARE</text>
+<text x="58" y="128" fill="#F5F2EC" font-family="DM Serif Display,Georgia,serif" font-size="58" letter-spacing="-1">PathLab OS</text>
+<text x="62" y="168" fill="#D2DEE0" font-family="Space Grotesk,Trebuchet MS,sans-serif" font-size="18">A laboratory workflow, connected end to end.</text>
+<text x="62" y="218" fill="#86AEB2" font-family="IBM Plex Mono,monospace" font-size="10" letter-spacing="1.8">PATIENTS   /   TESTS   /   REPORTS   /   BILLING</text>
+<g transform="translate(760 34)">
+ <ellipse cx="208" cy="99" rx="206" ry="115" fill="#4BC9B8" opacity=".055"/>
+ <path d="M99 91H172M244 91H317" stroke="#71D9CE" stroke-width="2" opacity=".85"/>
+ <path d="M163 91l-10-7v14zM253 91l-10-7v14z" fill="#71D9CE"/>
+ <rect x="0" y="48" width="116" height="88" rx="15" fill="#1C5360"/>
+ <rect x="138" y="48" width="116" height="88" rx="15" fill="#2C7580"/>
+ <rect x="276" y="48" width="116" height="88" rx="15" fill="#B6E9DE"/>
+ <circle cx="26" cy="76" r="8" fill="#B5EEE4"/><path d="M18 105h60M18 116h42" stroke="#9FD0D0" stroke-width="4" stroke-linecap="round"/>
+ <rect x="162" y="69" width="26" height="26" rx="6" fill="#A7E7DC"/><path d="M168 82h14M175 75v14" stroke="#205863" stroke-width="2.5" stroke-linecap="round"/>
+ <path d="M299 69h24v31h-24zM304 77h14M304 84h14M304 91h9" fill="none" stroke="#24545C" stroke-width="2.2" stroke-linecap="round"/>
+ <text x="58" y="158" text-anchor="middle" fill="#C5E3E0" font-family="IBM Plex Mono,monospace" font-size="10">PATIENT</text>
+ <text x="196" y="158" text-anchor="middle" fill="#C5E3E0" font-family="IBM Plex Mono,monospace" font-size="10">TESTS</text>
+ <text x="334" y="158" text-anchor="middle" fill="#D7F5EC" font-family="IBM Plex Mono,monospace" font-size="10">REPORTS</text>
+ <path d="M16 194H376" stroke="#83CFC5" stroke-opacity=".32"/>
+ <circle cx="28" cy="194" r="4" fill="#83CFC5"/><circle cx="144" cy="194" r="4" fill="#83CFC5"/><circle cx="260" cy="194" r="4" fill="#83CFC5"/><circle cx="376" cy="194" r="4" fill="#83CFC5"/>
+ <text x="392" y="198" fill="#95C7C1" font-family="IBM Plex Mono,monospace" font-size="9" text-anchor="end">WORKFLOW</text>
+</g>
 </svg>
