@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-labelledby="t d">
+<title id="t">ORBIT Studio</title><desc id="d">One workspace for documents, sheets, slides and code.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#191527"/><stop offset="1" stop-color="#302244"/></linearGradient><pattern id="p" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#FFFFFF" opacity=".09"/></pattern></defs>
+<rect width="1200" height="240" fill="url(#g)"/><rect width="1200" height="240" fill="url(#p)"/>
+<path d="M0 0h10v240H0z" fill="#E7A47F"/>
+<text x="54" y="54" fill="#E7A47F" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12" letter-spacing="2.6">02  /  DOCUMENT WORKSPACE</text>
+<text x="50" y="123" fill="#F5F1EA" font-family="DM Serif Display, Georgia, serif" font-size="52" letter-spacing="-1.2">ORBIT Studio</text>
+<text x="54" y="162" fill="#D5D7D9" font-family="Space Grotesk, Trebuchet MS, sans-serif" font-size="17">One workspace for documents, sheets, slides and code.</text>
+<text x="54" y="205" fill="#AEB7C2" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" letter-spacing="1.4">SELECTED PROJECT  /  02</text>
+<g transform="translate(784 26)">
+      <rect x="42" y="32" width="122" height="144" rx="12" fill="#E8DDD2" transform="rotate(-9 103 104)"/>
+      <rect x="126" y="22" width="122" height="151" rx="12" fill="#C5B7E2" transform="rotate(5 187 97)"/>
+      <rect x="205" y="44" width="126" height="132" rx="12" fill="#E7A47F" transform="rotate(10 268 110)"/>
+      <path d="M72 78h57M72 91h47M72 104h40" stroke="#8D756B" stroke-width="4" stroke-linecap="round" transform="rotate(-9 103 104)"/>
+      <path d="M157 76h64M157 89h64M157 102h64M157 115h44" stroke="#62577D" stroke-width="4" stroke-linecap="round" transform="rotate(5 187 97)"/>
+      <rect x="238" y="80" width="58" height="48" rx="5" fill="#45334B" transform="rotate(10 268 110)"/>
+      <path d="M247 92h40M247 102h40M247 112h28" stroke="#F0C7A6" stroke-width="3" stroke-linecap="round" transform="rotate(10 268 110)"/>
+    </g>
+</svg>
