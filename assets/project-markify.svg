@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-labelledby="t d">
+<title id="t">Markify</title><desc id="d">Biometric attendance with a live kiosk and admin portal.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0D1822"/><stop offset="1" stop-color="#243B50"/></linearGradient><pattern id="p" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#FFFFFF" opacity=".09"/></pattern></defs>
+<rect width="1200" height="240" fill="url(#g)"/><rect width="1200" height="240" fill="url(#p)"/>
+<path d="M0 0h10v240H0z" fill="#8FB5D8"/>
+<text x="54" y="54" fill="#8FB5D8" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12" letter-spacing="2.6">03  /  COMPUTER VISION</text>
+<text x="50" y="123" fill="#F5F1EA" font-family="DM Serif Display, Georgia, serif" font-size="52" letter-spacing="-1.2">Markify</text>
+<text x="54" y="162" fill="#D5D7D9" font-family="Space Grotesk, Trebuchet MS, sans-serif" font-size="17">Biometric attendance with a live kiosk and admin portal.</text>
+<text x="54" y="205" fill="#AEB7C2" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" letter-spacing="1.4">SELECTED PROJECT  /  03</text>
+<g transform="translate(830 25)">
+      <circle cx="155" cy="104" r="95" fill="#1E3447"/>
+      <circle cx="155" cy="104" r="78" fill="none" stroke="#8FB5D8" stroke-opacity=".35" stroke-width="1.5" stroke-dasharray="5 7"/>
+      <path d="M122 82q0-32 33-32t33 32v18q0 31-33 31t-33-31z" fill="#9CBBD5" opacity=".9"/>
+      <path d="M104 177q7-42 51-42t51 42" fill="#5D7891"/>
+      <path d="M90 55h26V42M220 55h-26V42M90 153h26v13M220 153h-26v13" fill="none" stroke="#B4D3EE" stroke-width="4" stroke-linecap="round"/>
+      <path d="M80 104h150" stroke="#6CE0C1" stroke-width="2" opacity=".9"/>
+      <circle cx="155" cy="104" r="4" fill="#6CE0C1"/>
+      <text x="155" y="223" text-anchor="middle" fill="#B8C9D6" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="2">LIVE MATCHING FLOW</text>
+    </g>
+</svg>
