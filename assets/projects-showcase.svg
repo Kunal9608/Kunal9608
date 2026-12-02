@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="t d">
+<title id="t">Kunal Dixit — Selected work</title>
+<desc id="d">Premium dark showcase of PathLab OS, ORBIT Studio, Markify, PiggyVault and phishing detection work.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#090B10"/><stop offset="1" stop-color="#111722"/></linearGradient>
+ <linearGradient id="p" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#141B28"/><stop offset="1" stop-color="#0F141D"/></linearGradient>
+</defs>
+<rect width="1200" height="760" rx="24" fill="url(#bg)"/>
+<text x="36" y="44" fill="#22D3EE" font-family="IBM Plex Mono,monospace" font-size="10" letter-spacing="2.4">03 / SELECTED WORK</text>
+<text x="36" y="84" fill="#F5F7FA" font-family="Sora,Arial,sans-serif" font-size="30" font-weight="700">Products, platforms and experiments I can talk about.</text>
+
+<g>
+ <rect x="36" y="116" width="554" height="238" rx="20" fill="url(#p)"/>
+ <text x="62" y="148" fill="#8B5CF6" font-family="IBM Plex Mono,monospace" font-size="9" letter-spacing="1.7">01 · OPERATIONS SOFTWARE</text>
+ <text x="62" y="190" fill="#F5F7FA" font-family="Sora,Arial,sans-serif" font-size="28" font-weight="700">PathLab OS</text>
+ <text x="62" y="219" fill="#A9B2BF" font-family="Sora,Arial,sans-serif" font-size="13">Laboratory management built around real diagnostic workflows.</text>
+ <text x="62" y="251" fill="#E2E5EA" font-family="IBM Plex Mono,monospace" font-size="10">FASTAPI · POSTGRESQL · REDIS · DOCKER</text>
+ <text x="62" y="315" fill="#687383" font-family="IBM Plex Mono,monospace" font-size="9">PATIENTS · BILLING · REPORTS · RBAC</text>
+ <circle cx="553" cy="147" r="4" fill="#8B5CF6"/>
+</g>
+
+<g>
+ <rect x="610" y="116" width="554" height="238" rx="20" fill="url(#p)"/>
+ <text x="636" y="148" fill="#22D3EE" font-family="IBM Plex Mono,monospace" font-size="9" letter-spacing="1.7">02 · DOCUMENT WORKSPACE</text>
+ <text x="636" y="190" fill="#F5F7FA" font-family="Sora,Arial,sans-serif" font-size="28" font-weight="700">ORBIT Studio</text>
+ <text x="636" y="219" fill="#A9B2BF" font-family="Sora,Arial,sans-serif" font-size="13">A multi-format workspace for PDFs, docs, sheets, slides and code.</text>
+ <text x="636" y="251" fill="#E2E5EA" font-family="IBM Plex Mono,monospace" font-size="10">PYTHON · FASTAPI · JAVASCRIPT · PYMUPDF</text>
+ <text x="636" y="315" fill="#687383" font-family="IBM Plex Mono,monospace" font-size="9">DOCUMENT FLOWS · FILE PROCESSING · UI</text>
+ <circle cx="1127" cy="147" r="4" fill="#22D3EE"/>
+</g>
+
+<g>
+ <rect x="36" y="376" width="354" height="238" rx="20" fill="url(#p)"/>
+ <text x="62" y="408" fill="#22D3EE" font-family="IBM Plex Mono,monospace" font-size="9" letter-spacing="1.7">03 · COMPUTER VISION</text>
+ <text x="62" y="450" fill="#F5F7FA" font-family="Sora,Arial,sans-serif" font-size="25" font-weight="700">Markify</text>
+ <text x="62" y="480" fill="#A9B2BF" font-family="Sora,Arial,sans-serif" font-size="12">Biometric attendance with live capture, liveness and admin tooling.</text>
+ <text x="62" y="526" fill="#E2E5EA" font-family="IBM Plex Mono,monospace" font-size="9">FASTAPI · DLİB · OPENCV</text>
+ <text x="62" y="580" fill="#687383" font-family="IBM Plex Mono,monospace" font-size="9">ATTENDANCE · ENROLMENT · ADMIN</text>
+ <circle cx="363" cy="407" r="4" fill="#22D3EE"/>
+</g>
+
+<g>
+ <rect x="408" y="376" width="354" height="238" rx="20" fill="url(#p)"/>
+ <text x="434" y="408" fill="#8B5CF6" font-family="IBM Plex Mono,monospace" font-size="9" letter-spacing="1.7">04 · BLOCKCHAIN</text>
+ <text x="434" y="450" fill="#F5F7FA" font-family="Sora,Arial,sans-serif" font-size="25" font-weight="700">PiggyVault</text>
+ <text x="434" y="480" fill="#A9B2BF" font-family="Sora,Arial,sans-serif" font-size="12">Goal-based savings rules enforced through Algorand smart contracts.</text>
+ <text x="434" y="526" fill="#E2E5EA" font-family="IBM Plex Mono,monospace" font-size="9">PYTEAL · ALGORAND SDK · VITE</text>
+ <text x="434" y="580" fill="#687383" font-family="IBM Plex Mono,monospace" font-size="9">SMART CONTRACTS · WALLET FLOWS</text>
+ <circle cx="735" cy="407" r="4" fill="#8B5CF6"/>
+</g>
+
+<g>
+ <rect x="780" y="376" width="384" height="238" rx="20" fill="url(#p)"/>
+ <text x="806" y="408" fill="#F0A6B5" font-family="IBM Plex Mono,monospace" font-size="9" letter-spacing="1.7">05 · CYBERSECURITY · SIH 2025</text>
+ <text x="806" y="450" fill="#F5F7FA" font-family="Sora,Arial,sans-serif" font-size="25" font-weight="700">Phishing Detection</text>
+ <text x="806" y="480" fill="#A9B2BF" font-family="Sora,Arial,sans-serif" font-size="12">URL, email and website signals brought into one usable detection flow.</text>
+ <text x="806" y="526" fill="#E2E5EA" font-family="IBM Plex Mono,monospace" font-size="9">PYTHON · AI/ML · FASTAPI · JS</text>
+ <text x="806" y="580" fill="#687383" font-family="IBM Plex Mono,monospace" font-size="9">DETECTION · INTEGRATION · SECURITY UX</text>
+ <circle cx="1137" cy="407" r="4" fill="#F0A6B5"/>
+</g>
+
+<text x="36" y="688" fill="#596372" font-family="IBM Plex Mono,monospace" font-size="9" letter-spacing="1.2">REPOSITORIES ARE LINKED BELOW · DETAILS KEPT HUMAN, NOT HYPE</text>
+<text x="36" y="721" fill="#A5AEBB" font-family="Sora,Arial,sans-serif" font-size="13">Five builds. Different domains. Same obsession with making the workflow hold up.</text>
+</svg>
