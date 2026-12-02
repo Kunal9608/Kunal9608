@@ -3,14 +3,12 @@ import path from "node:path";
 
 const USER = "Kunal9608";
 const API = "https://api.github.com";
-const TOKEN = process.env.GITHUB_TOKEN;
 
 const headers = {
   "Accept": "application/vnd.github+json",
   "X-GitHub-Api-Version": "2022-11-28",
   "User-Agent": "Kunal9608-profile-stats"
 };
-if (TOKEN) headers.Authorization = "Bearer " + TOKEN;
 
 async function getJson(url, optional = false) {
   const response = await fetch(url, { headers });
