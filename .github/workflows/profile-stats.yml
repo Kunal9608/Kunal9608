@@ -2,15 +2,8 @@ name: Refresh profile statistics
 
 on:
   schedule:
-    - cron: "23 4 * * *"
+    - cron: "*/5 * * * *"
   workflow_dispatch:
-  push:
-    branches:
-      - main
-    paths:
-      - "README.md"
-      - ".github/workflows/profile-stats.yml"
-      - ".github/scripts/generate-profile-stats.mjs"
 
 permissions:
   contents: write
@@ -21,33 +14,59 @@ concurrency:
 
 jobs:
   generate:
-    name: Generate repository-hosted profile visuals
+    name: Refresh repository-hosted profile visuals
     runs-on: ubuntu-latest
     timeout-minutes: 5
+
     steps:
       - name: Check out profile repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Set up Node
         uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
 
-      - name: Generate SVG statistics
+      - name: Generate live public GitHub statistics
         run: node .github/scripts/generate-profile-stats.mjs
-        env:
-          GITHUB_TOKEN: \${{ secrets.GITHUB_TOKEN }}
 
-      - name: Commit refreshed visuals
+      - name: Commit and publish changed visuals
+        shell: bash
         run: |
+          set -e
+
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/github-overview.svg assets/github-activity.svg
-          if git diff --cached --quiet; then
-            echo "Profile visuals are already up to date."
+
+          if git diff --quiet -- assets/github-overview.svg assets/github-activity.svg; then
+            echo "No profile statistic changes."
             exit 0
           fi
+
+          git add assets/github-overview.svg assets/github-activity.svg
           git commit -m "chore: refresh GitHub profile statistics"
-          git fetch origin main
-          git rebase origin/main
-          git push origin HEAD:main
+
+          for attempt in 1 2 3; do
+            if git fetch origin main && git rebase origin/main && git push origin HEAD:main; then
+              echo "Profile statistics published."
+              exit 0
+            fi
+
+            echo "Push attempt $attempt failed; retrying with latest main..."
+            git rebase --abort || true
+            git reset --hard origin/main
+            node .github/scripts/generate-profile-stats.mjs
+            git add assets/github-overview.svg assets/github-activity.svg
+
+            if git diff --cached --quiet; then
+              echo "Remote already contains the latest statistics."
+              exit 0
+            fi
+
+            git commit -m "chore: refresh GitHub profile statistics"
+          done
+
+          echo "Unable to publish profile statistics after 3 attempts."
+          exit 1
