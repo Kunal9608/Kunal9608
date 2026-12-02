@@ -1,0 +1,51 @@
+name: Refresh profile statistics
+
+on:
+  schedule:
+    - cron: "23 4 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "README.md"
+      - ".github/workflows/profile-stats.yml"
+      - ".github/scripts/generate-profile-stats.mjs"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-statistics
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    name: Generate repository-hosted profile visuals
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Generate SVG statistics
+        run: node .github/scripts/generate-profile-stats.mjs
+        env:
+          GITHUB_TOKEN: \${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit refreshed visuals
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/github-overview.svg assets/github-activity.svg
+          if git diff --cached --quiet; then
+            echo "Profile visuals are already up to date."
+            exit 0
+          fi
+          git commit -m "chore: refresh GitHub profile statistics"
+          git push
