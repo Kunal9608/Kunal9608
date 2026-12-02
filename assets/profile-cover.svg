@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
+  <title id="title">Kunal Dixit — Backend and Full-Stack Developer</title>
+  <desc id="desc">A dark editorial-style developer portfolio header with a software architecture motif.</desc>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#28312F" stroke-width="1" opacity=".48"/>
+    </pattern>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#202A27"/>
+      <stop offset="1" stop-color="#151C1A"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="360" fill="#111715"/>
+  <rect width="1280" height="360" fill="url(#grid)" opacity=".72"/>
+  <path d="M0 0H1280V8H0Z" fill="#D58C68"/>
+  <path d="M0 330H1280" stroke="#39433F" stroke-width="1"/>
+
+  <rect x="44" y="43" width="5" height="22" rx="2.5" fill="#D58C68"/>
+  <text x="64" y="59" fill="#B7C0B9" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="2.8">SOFTWARE ENGINEERING  /  INDIA</text>
+
+  <text x="44" y="154" fill="#F1EFE8" font-family="Inter, Helvetica, Arial, sans-serif" font-size="72" font-weight="750" letter-spacing="-3">Kunal Dixit</text>
+  <text x="48" y="201" fill="#E1A17D" font-family="Inter, Helvetica, Arial, sans-serif" font-size="23" font-weight="600" letter-spacing=".1">Backend &amp; Full-Stack Developer</text>
+  <text x="48" y="247" fill="#C0C7C1" font-family="Inter, Helvetica, Arial, sans-serif" font-size="17" font-weight="400">I build useful products, from data models to the interface.</text>
+
+  <line x1="48" y1="282" x2="660" y2="282" stroke="#3B4742" stroke-width="1"/>
+  <text x="48" y="313" fill="#E4E5DE" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="1.6">PYTHON</text>
+  <circle cx="126" cy="309" r="2.5" fill="#D58C68"/>
+  <text x="142" y="313" fill="#E4E5DE" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="1.6">FASTAPI</text>
+  <circle cx="224" cy="309" r="2.5" fill="#D58C68"/>
+  <text x="240" y="313" fill="#E4E5DE" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="1.6">POSTGRESQL</text>
+  <circle cx="365" cy="309" r="2.5" fill="#D58C68"/>
+  <text x="381" y="313" fill="#E4E5DE" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="1.6">JAVASCRIPT</text>
+
+  <rect x="744" y="34" width="492" height="292" rx="18" fill="url(#panel)" stroke="#3A4841" stroke-width="1.2"/>
+  <text x="774" y="68" fill="#AEB8B0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="2.1">A PRODUCT, UNDER THE HOOD</text>
+  <text x="1198" y="68" text-anchor="end" fill="#D58C68" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.5">01 — 04</text>
+
+  <path d="M874 139H1086M874 139V218H1086" fill="none" stroke="#627069" stroke-width="1.5" opacity=".85"/>
+  <path d="M986 139V218" fill="none" stroke="#627069" stroke-width="1.5"/>
+  <path d="M1086 139H1140V218H1086" fill="none" stroke="#627069" stroke-width="1.5"/>
+  <path d="M986 218H1140" fill="none" stroke="#627069" stroke-width="1.5"/>
+
+  <rect x="784" y="112" width="180" height="54" rx="9" fill="#25312C" stroke="#56665D"/>
+  <circle cx="804" cy="139" r="5" fill="#D58C68"/>
+  <text x="819" y="135" fill="#F1EFE8" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="700">PRODUCT UI</text>
+  <text x="819" y="151" fill="#AEB8B0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10">The user-facing layer</text>
+
+  <rect x="1000" y="112" width="204" height="54" rx="9" fill="#D58C68"/>
+  <circle cx="1020" cy="139" r="5" fill="#26302B"/>
+  <text x="1035" y="135" fill="#18201D" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="800">API / SERVICES</text>
+  <text x="1035" y="151" fill="#35423B" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10">Rules, validation, logic</text>
+
+  <rect x="784" y="192" width="180" height="54" rx="9" fill="#25312C" stroke="#56665D"/>
+  <circle cx="804" cy="219" r="5" fill="#A9B8A9"/>
+  <text x="819" y="215" fill="#F1EFE8" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="700">DATA LAYER</text>
+  <text x="819" y="231" fill="#AEB8B0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10">Models, queries, integrity</text>
+
+  <rect x="1000" y="192" width="204" height="54" rx="9" fill="#25312C" stroke="#56665D"/>
+  <circle cx="1020" cy="219" r="5" fill="#A9B8A9"/>
+  <text x="1035" y="215" fill="#F1EFE8" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="700">ACCESS &amp; TRUST</text>
+  <text x="1035" y="231" fill="#AEB8B0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10">Auth, roles, safe flows</text>
+
+  <text x="774" y="286" fill="#AEB8B0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" letter-spacing=".8">GOOD SOFTWARE IS A SYSTEM OF DETAILS.</text>
+  <rect x="1181" y="275" width="23" height="23" rx="6" fill="#D58C68"/>
+  <path d="M1188 286L1192 290L1198 282" fill="none" stroke="#18201D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
