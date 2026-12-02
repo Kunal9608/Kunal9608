@@ -6,162 +6,124 @@
 
 <br><br>
 
-<a href="https://github.com/Kunal9608"><img src="https://img.shields.io/badge/GitHub-111827?style=flat-square&logo=github&logoColor=F4F1EA&labelColor=111827" alt="GitHub"></a>
-&nbsp;
-<a href="https://www.linkedin.com/in/kunal-dixit-b63529291"><img src="https://img.shields.io/badge/LinkedIn-111827?style=flat-square&logo=linkedin&logoColor=F4F1EA&labelColor=111827" alt="LinkedIn"></a>
-&nbsp;
-<a href="mailto:kunaldixit.2995@gmail.com"><img src="https://img.shields.io/badge/Email-111827?style=flat-square&logo=gmail&logoColor=F4F1EA&labelColor=111827" alt="Email"></a>
+<a href="https://github.com/Kunal9608">GitHub</a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/kunal-dixit-b63529291">LinkedIn</a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="mailto:kunaldixit.2995@gmail.com">Email</a>
 
 </div>
 
 <br>
 
-## A developer who likes the whole picture.
+## ABOUT
 
-I'm **Kunal**, a Computer Science student and backend-focused developer from India.
+**Kunal Dixit** — Computer Science student and backend-focused developer from India.
 
-I like building software where the pieces actually have to work together: **data models, APIs, authentication, business logic, interfaces, integrations and deployment**. My projects have ranged from laboratory operations and document tooling to computer vision, blockchain and cybersecurity.
+I build software from the inside out: **APIs, databases, authentication, business logic, interfaces, integrations and deployment**. I learn fastest by taking an idea all the way to a working product, then going back through the rough edges.
 
-I’m currently pursuing **B.Tech in Computer Science & Engineering (Lateral Entry)** at Sarala Birla University after completing my CSE diploma.
+Currently pursuing **B.Tech in Computer Science & Engineering (Lateral Entry)** at Sarala Birla University after completing my CSE diploma.
 
-> **My bias:** build the workflow first. Then make the workflow reliable.
+**Focus:** Backend engineering · Full-stack products · Application security · Database engineering · System design
 
-### What I'm building toward
-
-**Backend engineering** · **Full-stack product development** · **Application security** · **Database engineering** · **System design**
+> Build the workflow first. Make the workflow reliable. Then make it beautiful.
 
 ---
 
-## The stack
-
-A practical toolkit across application code, services, data, interfaces and delivery.
+## STACK
 
 <div align="center">
 
-<img src="./assets/toolkit-panel.svg" width="100%" alt="Engineering toolkit grouped into languages, backend and APIs, data and storage, frontend and UI, developer workflow, and areas of exploration">
+<img src="./assets/toolkit-panel.svg" width="100%" alt="Kunal Dixit engineering stack">
 
 </div>
 
 ---
 
-## GitHub activity
-
-A live snapshot of what’s happening across my public work.
+## SELECTED WORK
 
 <div align="center">
 
-<img width="100%" src="./assets/github-overview.svg" alt="GitHub public profile statistics and language breakdown">
+<img src="./assets/projects-showcase.svg" width="100%" alt="Kunal Dixit selected projects">
 
-<br><br>
+</div>
 
-<img width="72%" src="https://streak-stats.demolab.com?user=Kunal9608&hide_border=true&background=101A29&ring=E7A47F&fire=E7A47F&currStreakLabel=E7A47F&sideLabels=CAD3DF&sideNums=F4F1EA&currStreakNum=F4F1EA&dates=8E9AAD" alt="GitHub contribution streak">
+<br>
 
-<br><br>
+<div align="center">
 
-<img width="100%" src="./assets/github-activity.svg" alt="Recent public GitHub activity chart">
+<a href="https://github.com/Kunal9608/PATHALAB-MANAGEMENT-SOFTWARE"><b>PATHLAB OS</b></a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="https://github.com/Kunal9608/PDF-EDITOR"><b>ORBIT STUDIO</b></a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="https://github.com/Kunal9608/MARKIFY-FACE-RECOGNITION"><b>MARKIFY</b></a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="https://github.com/Kunal9608/PIGGY-VAULT-ALGORAND"><b>PIGGYVAULT</b></a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="https://github.com/Kunal9608/SIH-25"><b>PHISHING DETECTION</b></a>
 
 </div>
 
 ---
 
-# Selected work
+## HOW I BUILD
 
-The projects below are the work I’d point to when someone asks, **“What kind of software do you actually build?”**
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<a href="https://github.com/Kunal9608/PATHALAB-MANAGEMENT-SOFTWARE">
-<img src="./assets/project-pathlab.svg" width="100%" alt="PathLab OS">
-</a>
+### 01 — Workflow first
 
-### PathLab OS
-**Laboratory operations · Full-stack application**
+I start with the real user flow: what enters the system, what state changes, what can fail, and what needs to remain consistent.
 
-A Laboratory Information System built around real diagnostic-lab workflows — patient and staff operations, test management, billing, report generation and administration.
+</td>
+<td width="50%" valign="top">
 
-**Engineering focus:** API architecture · data modelling · authentication & roles · workflow integration · deployment
+### 02 — Backend stays predictable
 
-`Python` `FastAPI` `PostgreSQL` `Redis` `JavaScript` `Docker`
+Clear API contracts, validation, permissions, useful errors and sensible data models beat clever code.
 
-<br>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-<a href="https://github.com/Kunal9608/PDF-EDITOR">
-<img src="./assets/project-orbit.svg" width="100%" alt="ORBIT Studio">
-</a>
+### 03 — UI is part of the system
 
-### ORBIT Studio
-**Document & office workbench**
+Loading, empty, error, responsive and recovery states matter. A feature is not finished just because the happy path works.
 
-A multi-format workspace for PDFs, Word documents, spreadsheets, presentations and code. It combines browser-side document storage with a FastAPI processing layer and a unified editing experience.
+</td>
+<td width="50%" valign="top">
 
-**Engineering focus:** document workflows · file processing · frontend integration · local-first storage
+### 04 — Ship, then harden
 
-`Python` `FastAPI` `JavaScript` `IndexedDB` `PyMuPDF`
+Auth boundaries, duplicate actions, bad input, partial failures, database behaviour and deployment deserve attention before users find them.
 
-<br>
-
-<a href="https://github.com/Kunal9608/MARKIFY-FACE-RECOGNITION">
-<img src="./assets/project-markify.svg" width="100%" alt="Markify">
-</a>
-
-### Markify
-**Biometric attendance · Computer vision**
-
-A face-recognition attendance platform with staff enrolment, live attendance capture, liveness checks and an administrative portal.
-
-**Engineering focus:** FastAPI services · computer-vision integration · attendance workflows · admin tooling
-
-`Python` `FastAPI` `Dlib` `OpenCV` `SQLite` `JavaScript`
-
-<br>
-
-<a href="https://github.com/Kunal9608/PIGGY-VAULT-ALGORAND">
-<img src="./assets/project-piggyvault.svg" width="100%" alt="PiggyVault">
-</a>
-
-### PiggyVault
-**Goal-based savings · Algorand**
-
-A decentralised savings application where PyTeal smart-contract rules control goal-based fund locks and withdrawal conditions.
-
-**Engineering focus:** smart-contract logic · wallet flows · transactions · application integration
-
-`PyTeal` `Algorand SDK` `Node.js` `Express` `Vite`
-
-<br>
-
-<a href="https://github.com/Kunal9608/SIH-25">
-<img src="./assets/project-phishing.svg" width="100%" alt="Phishing detection project">
-</a>
-
-### Phishing URL, Email & Website Detection
-**Smart India Hackathon 2025 · Cybersecurity**
-
-A team project exploring phishing detection across URLs, email content and website text. I contributed to the frontend and integration work, connecting detection results to a usable interface.
-
-**Engineering focus:** detection workflows · frontend integration · security UX
-
-`Python` `AI/ML` `FastAPI` `JavaScript` `Cybersecurity`
+</td>
+</tr>
+</table>
 
 ---
 
-# How I think about software
+## GITHUB / LIVE
 
-I’m less interested in making a demo look finished than making the **underlying workflow hold up**.
+This section is generated from **public GitHub data** and refreshed automatically.
 
-### 01 — Start with the real workflow
-Understand who is using the system, what they need to do, what can go wrong, and what state the application needs to preserve.
+<div align="center">
 
-### 02 — Make the backend boring
-Clear API contracts, validation, predictable errors, sensible data models and explicit permissions are good things. Boring backend code is often a compliment.
+<img src="./assets/github-overview.svg" width="100%" alt="Live GitHub public profile statistics">
 
-### 03 — Treat the interface as part of the system
-Loading states, empty states, responsive behaviour, feedback and error recovery matter just as much as the happy path.
+<br><br>
 
-### 04 — Think about failure before launch
-Auth boundaries, bad input, duplicate actions, missing data, partial failures and deployment behaviour deserve attention before users discover them.
+<img src="./assets/github-activity.svg" width="100%" alt="Recent public GitHub activity over twelve weeks">
+
+</div>
+
+<sub>Stats refresh every 5 minutes. Activity is based on GitHub's public events API, so private contributions are intentionally excluded.</sub>
 
 ---
 
-## Education
+## EDUCATION
 
 **B.Tech — Computer Science & Engineering (Lateral Entry)**  
 Sarala Birla University, Ranchi · **2026–2029** · *Pursuing*
@@ -170,25 +132,29 @@ Sarala Birla University, Ranchi · **2026–2029** · *Pursuing*
 Sarala Birla University, Ranchi · **2023–2026** · **CGPA 7.58 / 10**
 
 ### Smart India Hackathon 2025
-**National Finalist** · Problem Statement 25159 · Blockchain & Cybersecurity  
-Six-member team working on a real-time phishing detection and prevention system.
+
+**National Finalist** · Problem Statement 25159 · Blockchain & Cybersecurity
+
+Six-member team working on a real-time phishing detection and prevention system. My contribution included frontend and integration work around the detection flow.
 
 ---
 
-## Currently looking for
+## CURRENTLY
 
-Backend / full-stack engineering opportunities, strong technical collaborations, and projects where I can work on the parts that make a product actually function.
+**Looking for:** Backend / full-stack engineering opportunities, serious technical collaborations, and products where I can own meaningful parts of the system.
 
-If the problem is interesting, the stack is secondary.
+**Interested in:** APIs · distributed systems · security · databases · developer tooling · practical AI/ML
+
+---
 
 <div align="center">
 
 <br>
 
-<a href="mailto:kunaldixit.2995@gmail.com"><b>EMAIL</b></a>
-&nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;
+<a href="mailto:kunaldixit.2995@gmail.com"><b>LET'S BUILD</b></a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/kunal-dixit-b63529291"><b>LINKEDIN</b></a>
-&nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;·&nbsp;&nbsp;
 <a href="https://github.com/Kunal9608"><b>GITHUB</b></a>
 
 <br><br>
