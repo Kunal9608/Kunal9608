@@ -34,11 +34,11 @@ I’m currently pursuing **B.Tech in Computer Science & Engineering (Lateral Ent
 
 ## The stack
 
-Tools I use across product work, backend services, data and deployment.
+A practical toolkit across application code, services, data, interfaces and delivery.
 
 <div align="center">
 
-<img src="./assets/toolkit-panel.svg" width="100%" alt="Engineering toolkit: languages, backend APIs, databases, frontend, developer tools and additional technologies">
+<img src="./assets/toolkit-panel.svg" width="100%" alt="Engineering toolkit grouped into languages, backend and APIs, data and storage, frontend and UI, developer workflow, and areas of exploration">
 
 </div>
 
@@ -50,8 +50,7 @@ A live snapshot of what’s happening across my public work.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Kunal9608&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github&bg_color=101A29&title_color=E7A47F&text_color=E4E8EF&icon_color=9CCBF0" alt="Kunal's GitHub statistics">
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kunal9608&layout=compact&hide_border=true&langs_count=8&bg_color=101A29&title_color=E7A47F&text_color=E4E8EF" alt="Most used languages">
+<img width="100%" src="./assets/github-overview.svg" alt="GitHub public profile statistics and language breakdown">
 
 <br><br>
 
@@ -59,7 +58,7 @@ A live snapshot of what’s happening across my public work.
 
 <br><br>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Kunal9608&bg_color=101A29&color=CAD3DF&line=E7A47F&point=9CCBF0&area=true&hide_border=true" alt="GitHub contribution activity graph">
+<img width="100%" src="./assets/github-activity.svg" alt="Recent public GitHub activity chart">
 
 </div>
 
