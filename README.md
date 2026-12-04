@@ -1,20 +1,18 @@
-<!--
-  Kunal Dixit | GitHub Profile
-  Profile repository: github.com/Kunal9608/Kunal9608
--->
-
+<!-- Kunal Dixit | GitHub Profile -->
 <div align="center">
-  <img src="https://avatars.githubusercontent.com/u/130462026?v=4" width="132" alt="Kunal Dixit profile photo" />
-  <br><br>
-  <img src="./assets/profile-cover.svg" width="100%" alt="Kunal Dixit — Backend-focused developer" />
-  <br><br>
-  <a href="https://github.com/Kunal9608">GitHub</a>
-  &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/kunal-dixit-b63529291">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="mailto:kunaldixit.2995@gmail.com">Email</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/Kunal9608?tab=repositories">Repositories</a>
+
+<img src="./assets/profile-cover.svg" width="100%" alt="Kunal Dixit — green dot-matrix developer banner" />
+
+<br><br>
+
+<a href="https://github.com/Kunal9608">GitHub</a>
+&nbsp;·&nbsp;
+<a href="https://www.linkedin.com/in/kunal-dixit-b63529291">LinkedIn</a>
+&nbsp;·&nbsp;
+<a href="mailto:kunaldixit.2995@gmail.com">Email</a>
+&nbsp;·&nbsp;
+<a href="https://github.com/Kunal9608?tab=repositories">Repositories</a>
+
 </div>
 
 ---
@@ -63,17 +61,17 @@ I enjoy turning practical problems into working software. My work usually spans 
 
 ---
 
-## GitHub activity
+## GitHub contributions
 
 <div align="center">
-  <img src="https://ghchart.rshah.org/22c55e/Kunal9608" width="100%" alt="Kunal Dixit's GitHub contribution calendar — green contribution squares" />
+  <img src="https://ghchart.rshah.org/22c55e/Kunal9608" width="100%" alt="GitHub contribution heatmap for Kunal9608, shown as green contribution squares" />
   <br>
-  <sub>Contribution calendar · Green squares represent GitHub contribution activity. The chart is provided by the GitHub Chart API.</sub>
+  <sub>Live contribution calendar · Green squares represent GitHub contributions. Private activity visibility depends on GitHub profile settings.</sub>
   <br><br>
   <img src="./assets/github-overview.svg" width="100%" alt="Automatically refreshed public GitHub statistics" />
 </div>
 
-<sub>Profile statistics are generated from public GitHub repository data and refreshed automatically by GitHub Actions. The contribution calendar is a separate live image and may be cached by its provider.</sub>
+<sub>Public profile statistics are generated from GitHub data and refreshed automatically by GitHub Actions. The contribution calendar is rendered separately from GitHub contribution activity.</sub>
 
 ---
 
@@ -112,12 +110,16 @@ Worked with a six-member team on a phishing detection and prevention solution un
 ---
 
 <div align="center">
-  <h3>Let's build something useful.</h3>
-  <a href="mailto:kunaldixit.2995@gmail.com">Email</a>
-  &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/kunal-dixit-b63529291">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/Kunal9608">GitHub</a>
-  <br><br>
-  <sub>Built with curiosity. Improved through bugs. Shipped with care.</sub>
+
+### Let's build something useful.
+
+<a href="mailto:kunaldixit.2995@gmail.com">Email</a>
+&nbsp;·&nbsp;
+<a href="https://www.linkedin.com/in/kunal-dixit-b63529291">LinkedIn</a>
+&nbsp;·&nbsp;
+<a href="https://github.com/Kunal9608">GitHub</a>
+
+<br><br>
+<sub>Built with curiosity. Improved through bugs. Shipped with care.</sub>
+
 </div>
