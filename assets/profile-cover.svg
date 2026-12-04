@@ -10,7 +10,7 @@
   <pattern id="micro" width="18" height="18" patternUnits="userSpaceOnUse"><rect x="2" y="2" width="5" height="5" rx="1" fill="#35D86F" opacity=".2"/></pattern>
   <filter id="photoContrast" color-interpolation-filters="sRGB">
     <feColorMatrix type="saturate" values="0"/>
-    <feComponentTransfer><feFuncR type="linear" slope="2.1" intercept="-0.48"/><feFuncG type="linear" slope="2.1" intercept="-0.48"/><feFuncB type="linear" slope="2.1" intercept="-0.48"/></feComponentTransfer>
+    <feComponentTransfer><feFuncR type="linear" slope="3" intercept="-1.8"/><feFuncG type="linear" slope="2.1" intercept="-0.48"/><feFuncB type="linear" slope="2.1" intercept="-0.48"/></feComponentTransfer>
   </filter>
   <mask id="portraitMask" maskUnits="userSpaceOnUse" x="1040" y="0" width="560" height="520">
     <image href="https://avatars.githubusercontent.com/u/130462026?v=4" x="1090" y="5" width="500" height="510" preserveAspectRatio="xMidYMid slice" filter="url(#photoContrast)"/>
