@@ -1,17 +1,12 @@
 <!-- Kunal Dixit | GitHub Profile -->
+
 <div align="center">
 
 <img src="./assets/profile-cover.svg" width="100%" alt="Kunal Dixit — green dot-matrix developer banner" />
 
-<br><br>
+<br/>
 
-<a href="https://github.com/Kunal9608">GitHub</a>
-&nbsp;·&nbsp;
-<a href="https://www.linkedin.com/in/kunal-dixit-b63529291">LinkedIn</a>
-&nbsp;·&nbsp;
-<a href="mailto:kunaldixit.2995@gmail.com">Email</a>
-&nbsp;·&nbsp;
-<a href="https://github.com/Kunal9608?tab=repositories">Repositories</a>
+[GitHub](https://github.com/Kunal9608) · [LinkedIn](https://www.linkedin.com/in/kunal-dixit-b63529291) · [Email](mailto:kunaldixit.2995@gmail.com) · [Repositories](https://github.com/Kunal9608?tab=repositories)
 
 </div>
 
@@ -19,107 +14,131 @@
 
 ## About
 
-Hey, I'm **Kunal Dixit** — a Computer Science student and backend-focused developer from India.
+I'm **Kunal Dixit**, a Computer Science student and backend / full-stack developer focused on building practical, database-driven applications.
 
-I enjoy turning practical problems into working software. My work usually spans backend APIs, databases, authentication, integrations, frontend implementation and deployment — with a focus on making the complete workflow reliable.
+My work spans API design, authentication and authorization, PostgreSQL data modelling, caching, integrations, responsive interfaces and deployment. I enjoy taking a feature from its first workflow sketch through implementation, testing and release.
 
-- 🎓 Pursuing **B.Tech in Computer Science & Engineering (Lateral Entry)** at Sarala Birla University, Ranchi.
-- 🧩 Completed a **Diploma in Computer Science & Engineering**.
-- ⚙️ Interested in backend engineering, full-stack products, application security and database design.
-- 🤝 Open to meaningful collaborations, learning opportunities and challenging projects.
-
-> Build the workflow. Make it reliable. Then make it beautiful.
+- 🎓 B.Tech CSE (Lateral Entry), Sarala Birla University, Ranchi — pursuing
+- 🧩 Diploma in CSE completed — CGPA **7.58 / 10**
+- 🏆 Smart India Hackathon 2025 — **National Finalist**
+- 🔍 Current interests: backend engineering, system design, application security and practical AI/ML
 
 ---
 
-## Tech stack
+## Technology
 
 <div align="center">
-  <img src="./assets/toolkit-panel.svg" width="100%" alt="Languages, backend, data and delivery tools" />
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111111" alt="JavaScript"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express"/>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
+<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"/>
+<img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
+<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111111" alt="Linux"/>
+<img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman"/>
+
 </div>
 
-**Core tools:** Python · FastAPI · JavaScript · HTML · CSS · PostgreSQL · MySQL · Redis · Docker · Git
-
-**Exploring:** Computer vision · Blockchain · Cybersecurity · System design · Practical AI/ML
+| Area | Tools and concepts |
+|---|---|
+| **Languages** | Python, JavaScript (ES6+), SQL |
+| **Backend & APIs** | FastAPI, REST API design, Pydantic, JWT authentication, RBAC, Node.js, Express |
+| **Databases & caching** | PostgreSQL, MySQL, SQLite, Redis, schema design, indexing, query optimisation |
+| **Frontend** | HTML5, CSS3, responsive UI, Vite, API integration |
+| **DevOps & engineering** | Docker, Docker Compose, Git, GitHub, Linux, Postman, OpenAPI / Swagger |
+| **Specialised** | OpenCV, Dlib, liveness detection, PyTeal, Algorand SDK |
 
 ---
 
 ## Selected projects
 
+These are real repositories from my GitHub profile. The descriptions below reflect the projects and their documented scope.
+
+### [PathLab OS — Laboratory Information System](https://github.com/Kunal9608/PATHALAB-MANAGEMENT-SOFTWARE)
+
+A full-stack diagnostic laboratory platform covering patient registration, diagnostic test workflows, billing, PDF report generation and role-based staff operations. Built around modular FastAPI APIs and a normalised PostgreSQL data model, with Redis caching and Docker-based deployment.
+
+**Stack:** Python · FastAPI · PostgreSQL · Redis · JavaScript · Docker
+
+### [Markify — Biometric Attendance Platform](https://github.com/Kunal9608/MARKIFY-FACE-RECOGNITION)
+
+A face-recognition attendance system with live camera capture, liveness checks, enrolment and attendance workflows, plus an administrative dashboard and report exports.
+
+**Stack:** Python · FastAPI · Dlib · OpenCV · SQLite · JavaScript
+
+### [PiggyVault — Algorand Savings Vault](https://github.com/Kunal9608/PIGGY-VAULT-ALGORAND)
+
+A decentralised savings application using Algorand smart contracts to enforce goal-based fund locks, with wallet integration and ALGO-to-fiat price conversion.
+
+**Stack:** PyTeal · Algorand SDK · Node.js · Express · Vite · JavaScript
+
+### [ORBIT Studio — Document & Office Workbench](https://github.com/Kunal9608/PDF-EDITOR)
+
+A browser-based workspace for PDF, Word, spreadsheet, presentation and code files, with editing tools, document conversion and a local-first IndexedDB storage approach.
+
+**Stack:** Python · FastAPI · HTML · CSS · JavaScript · PyMuPDF · IndexedDB
+
+### [Phishing Detection & Prevention — SIH 2025](https://github.com/Kunal9608/SIH-25)
+
+A team project focused on identifying phishing URLs and messages. At the national hackathon stage, my work covered the frontend and the AI/ML detection module as part of a six-member team.
+
+**Recognition:** Smart India Hackathon 2025 — National Finalist
+
+### [Staff Management Web App — Prototype](https://github.com/Kunal9608/STATIONARY-STOCK-MANAGEMENT)
+
+A small static HTML, CSS and JavaScript prototype for signup, profile updates and basic staff / admin views. Listed as a prototype rather than a production inventory platform.
+
+---
+
+## GitHub activity
+
 <div align="center">
-  <img src="./assets/projects-showcase.svg" width="100%" alt="Selected software projects" />
+
+<img src="https://ghchart.rshah.org/22c55e/Kunal9608" width="100%" alt="Green GitHub contribution calendar for Kunal9608" />
+
+<br/>
+<sub>Contribution calendar · Squares reflect GitHub contribution activity. Private contribution visibility follows GitHub profile settings.</sub>
+
+<br/><br/>
+
+<img src="./assets/github-overview.svg" width="100%" alt="Automatically refreshed public GitHub profile statistics" />
+
 </div>
 
-| Project | What it does | Repository |
-|---|---|---|
-| **PathLab OS** | Diagnostic laboratory management: patient workflows, reports, billing, roles and integrations | [View project](https://github.com/Kunal9608/PATHALAB-MANAGEMENT-SOFTWARE) |
-| **ORBIT Studio** | Multi-format document workspace and PDF tooling | [View project](https://github.com/Kunal9608/PDF-EDITOR) |
-| **Markify** | Computer-vision based attendance and admin workflows | [View project](https://github.com/Kunal9608/MARKIFY-FACE-RECOGNITION) |
-| **PiggyVault** | Goal-based savings concept built around Algorand smart contracts | [View project](https://github.com/Kunal9608/PIGGY-VAULT-ALGORAND) |
-| **Phishing Detection** | Cybersecurity project focused on phishing detection and prevention | [View project](https://github.com/Kunal9608/SIH-25) |
-| **Stationery Stock Management** | Inventory and stock-management application | [View project](https://github.com/Kunal9608/STATIONARY-STOCK-MANAGEMENT) |
+<sub>The overview panel is refreshed by GitHub Actions from public profile and repository data. It does not estimate private contribution activity.</sub>
 
 ---
 
-## GitHub contributions
-
-<div align="center">
-  <img src="https://ghchart.rshah.org/22c55e/Kunal9608" width="100%" alt="GitHub contribution heatmap for Kunal9608, shown as green contribution squares" />
-  <br>
-  <sub>Live contribution calendar · Green squares represent GitHub contributions. Private activity visibility depends on GitHub profile settings.</sub>
-  <br><br>
-  <img src="./assets/github-overview.svg" width="100%" alt="Automatically refreshed public GitHub statistics" />
-</div>
-
-<sub>Public profile statistics are generated from GitHub data and refreshed automatically by GitHub Actions. The contribution calendar is rendered separately from GitHub contribution activity.</sub>
-
----
-
-## How I approach engineering
-
-| Principle | What it means in practice |
-|---|---|
-| **Understand the workflow** | Map inputs, state changes, edge cases and failure paths before adding features. |
-| **Keep APIs predictable** | Validate inputs, define clear contracts, handle permissions and return useful errors. |
-| **Respect data** | Think about schema design, consistency, access boundaries and query behaviour. |
-| **Finish the whole feature** | Loading, empty, error, responsive and recovery states matter as much as the happy path. |
-| **Test before shipping** | Check authentication, duplicate actions, partial failures and deployment behaviour. |
-
----
-
-## Education & recognition
+## Education
 
 **B.Tech — Computer Science & Engineering (Lateral Entry)**  
-Sarala Birla University, Ranchi · Pursuing
+Sarala Birla University, Ranchi · 2026–2029 · Pursuing
 
 **Diploma — Computer Science & Engineering**  
-Sarala Birla University, Ranchi · Completed · CGPA **7.58 / 10**
-
-**Smart India Hackathon 2025**  
-Worked with a six-member team on a phishing detection and prevention solution under the Blockchain & Cybersecurity theme. My work focused on frontend development and integration.
+Sarala Birla University, Ranchi · 2023–2026 · CGPA **7.58 / 10**
 
 ---
 
-## What I'm focused on
+## Let's connect
 
-- Building dependable backend services and full-stack applications.
-- Improving API design, database performance and application security.
-- Learning system design through real projects rather than buzzwords.
-- Collaborating with people who care about shipping useful software.
-
----
+I'm interested in backend and full-stack engineering opportunities, useful collaborations and projects where good engineering practices matter.
 
 <div align="center">
 
-### Let's build something useful.
+[![GitHub](https://img.shields.io/badge/GitHub-Kunal9608-181717?style=flat-square&logo=github)](https://github.com/Kunal9608)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kunal_Dixit-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/kunal-dixit-b63529291)
+[![Email](https://img.shields.io/badge/Email-Contact-22C55E?style=flat-square&logo=gmail&logoColor=white)](mailto:kunaldixit.2995@gmail.com)
 
-<a href="mailto:kunaldixit.2995@gmail.com">Email</a>
-&nbsp;·&nbsp;
-<a href="https://www.linkedin.com/in/kunal-dixit-b63529291">LinkedIn</a>
-&nbsp;·&nbsp;
-<a href="https://github.com/Kunal9608">GitHub</a>
+</div>
 
-<br><br>
-<sub>Built with curiosity. Improved through bugs. Shipped with care.</sub>
-
+<div align="center">
+<sub>Build with intent. Test the edges. Ship with care.</sub>
 </div>
