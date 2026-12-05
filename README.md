@@ -1,144 +1,128 @@
-<!-- Kunal Dixit | GitHub Profile -->
-
+<!-- Kunal Dixit | Developer portfolio -->
 <div align="center">
 
-<img src="./assets/profile-cover.svg" width="100%" alt="Kunal Dixit — green dot-matrix developer banner" />
+<img src="./assets/profile-cover.svg" width="100%" alt="Kunal Dixit — Backend and Full-Stack Developer" />
 
-<br/>
+# Kunal Dixit
+**Backend & Full-Stack Developer | B.Tech CSE | SIH 2025 National Finalist**
 
-[GitHub](https://github.com/Kunal9608) · [LinkedIn](https://www.linkedin.com/in/kunal-dixit-b63529291) · [Email](mailto:kunaldixit.2995@gmail.com) · [Repositories](https://github.com/Kunal9608?tab=repositories)
+Building secure, database-driven applications — from API architecture to usable interfaces.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kunal-dixit-b63529291)
+[![Email](https://img.shields.io/badge/Email-Contact-22C55E?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kunaldixit.2995@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Projects-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kunal9608?tab=repositories)
 
 </div>
 
 ---
 
-## About
+## 01 / About me
 
-I'm **Kunal Dixit**, a Computer Science student and backend / full-stack developer focused on building practical, database-driven applications.
+I'm a Computer Science undergraduate at **Sarala Birla University, Ranchi**, pursuing B.Tech through lateral entry after completing my Diploma in CSE.
 
-My work spans API design, authentication and authorization, PostgreSQL data modelling, caching, integrations, responsive interfaces and deployment. I enjoy taking a feature from its first workflow sketch through implementation, testing and release.
+My focus is backend and full-stack engineering: designing REST APIs, modelling relational data, implementing access controls, integrating external services and building responsive applications. My projects span healthcare operations, biometric attendance, document processing, cybersecurity and blockchain.
 
-- 🎓 B.Tech CSE (Lateral Entry), Sarala Birla University, Ranchi — pursuing
-- 🧩 Diploma in CSE completed — CGPA **7.58 / 10**
-- 🏆 Smart India Hackathon 2025 — **National Finalist**
-- 🔍 Current interests: backend engineering, system design, application security and practical AI/ML
+**Engineering interests:** System design · Application security · Database performance · Practical AI/ML
 
----
+**Recognition:** Smart India Hackathon 2025 — National Finalist (six-member team; frontend and AI/ML detection module).
 
-## Technology
+## 02 / Featured engineering projects
+
+### [PathLab OS — Diagnostic Laboratory Management](https://github.com/Kunal9608/PATHALAB-MANAGEMENT-SOFTWARE)
+**Healthcare · Backend architecture · Full-stack**
+
+A diagnostic laboratory platform covering patient intake, billing, test workflows, reporting and staff operations.
+
+- FastAPI and SQLAlchemy with PostgreSQL row-level security, indexed queries and cursor pagination.
+- Redis-backed caching, role-based access, audit workflows and offline intake reconciliation.
+- Cashfree dynamic UPI QR integration, payment reconciliation and structured diagnostic PDF reports.
+
+`Python` · `FastAPI` · `SQLAlchemy` · `PostgreSQL` · `Redis` · `JavaScript` · `Docker`
+
+### [MARKIFY.AI — Biometric Attendance Platform](https://github.com/Kunal9608/MARKIFY-FACE-RECOGNITION)
+**Computer vision · Security · Multi-tenant APIs**
+
+A unified biometric kiosk, administration portal and external attendance API.
+
+- Dlib face embeddings, OpenCV image preprocessing and heuristic liveness checks.
+- AES-256-GCM encryption at rest, HMAC-based indexes and scoped API keys.
+- Tenant-isolated attendance workflows, analytics and CSV/PDF exports.
+
+`Python` · `FastAPI` · `OpenCV` · `Dlib` · `SQLite` · `Docker`
+
+### [ORBIT Studio — Universal Document Workbench](https://github.com/Kunal9608/PDF-EDITOR)
+**Document engineering · Local-first storage · AI integration**
+
+A browser-based workspace for PDF, Word, spreadsheets, presentations and structured code.
+
+- Document editing, OCR, conversion and export workflows across multiple formats.
+- Browser-side IndexedDB vault with stateless backend processing.
+- AI-assisted writing tools, file validation and automated office-engine tests.
+
+`Python` · `FastAPI` · `PyMuPDF` · `JavaScript` · `IndexedDB`
+
+## 03 / More projects
+
+| Project | Engineering focus |
+| :--- | :--- |
+| [**SIH 2025 — Phishing Detection**](https://github.com/Kunal9608/SIH-25) | Team project exploring CNN, BERT, GNN and threat intelligence for phishing URLs, emails and website text. |
+| [**PiggyVault — Algorand Savings**](https://github.com/Kunal9608/PIGGY-VAULT-ALGORAND) | Goal-based savings on Algorand Testnet using PyTeal contracts, wallet integration and Node.js APIs. |
+| [**Staff Management Web App**](https://github.com/Kunal9608/STATIONARY-STOCK-MANAGEMENT) | Early static frontend prototype for signup, profile and staff/admin workflows. |
+
+## 04 / Technology & engineering toolkit
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111111" alt="JavaScript"/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express"/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
-<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"/>
-<img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111111" alt="Linux"/>
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
 
 </div>
 
-| Area | Tools and concepts |
-|---|---|
-| **Languages** | Python, JavaScript (ES6+), SQL |
-| **Backend & APIs** | FastAPI, REST API design, Pydantic, JWT authentication, RBAC, Node.js, Express |
-| **Databases & caching** | PostgreSQL, MySQL, SQLite, Redis, schema design, indexing, query optimisation |
-| **Frontend** | HTML5, CSS3, responsive UI, Vite, API integration |
-| **DevOps & engineering** | Docker, Docker Compose, Git, GitHub, Linux, Postman, OpenAPI / Swagger |
-| **Specialised** | OpenCV, Dlib, liveness detection, PyTeal, Algorand SDK |
+| Domain | Tools & concepts |
+| :--- | :--- |
+| **Backend** | Python, FastAPI, Pydantic, SQLAlchemy, REST, OpenAPI, Node.js, Express |
+| **Data** | SQL, PostgreSQL, MySQL, SQLite, Redis, IndexedDB, indexing, caching |
+| **Frontend** | JavaScript, HTML5, CSS3, Vite, responsive UI, API integration |
+| **Security** | JWT, RBAC, row-level security, API keys, encryption, rate limiting |
+| **AI & specialised** | OpenCV, Dlib, CNN/BERT/GNN project exposure, PyMuPDF, PyTeal, Algorand SDK |
+| **Tooling** | Docker, Docker Compose, Git, GitHub, Linux, Postman |
 
----
-
-## Selected projects
-
-These are real repositories from my GitHub profile. The descriptions below reflect the projects and their documented scope.
-
-### [PathLab OS — Laboratory Information System](https://github.com/Kunal9608/PATHALAB-MANAGEMENT-SOFTWARE)
-
-A full-stack diagnostic laboratory platform covering patient registration, diagnostic test workflows, billing, PDF report generation and role-based staff operations. Built around modular FastAPI APIs and a normalised PostgreSQL data model, with Redis caching and Docker-based deployment.
-
-**Stack:** Python · FastAPI · PostgreSQL · Redis · JavaScript · Docker
-
-### [Markify — Biometric Attendance Platform](https://github.com/Kunal9608/MARKIFY-FACE-RECOGNITION)
-
-A face-recognition attendance system with live camera capture, liveness checks, enrolment and attendance workflows, plus an administrative dashboard and report exports.
-
-**Stack:** Python · FastAPI · Dlib · OpenCV · SQLite · JavaScript
-
-### [PiggyVault — Algorand Savings Vault](https://github.com/Kunal9608/PIGGY-VAULT-ALGORAND)
-
-A decentralised savings application using Algorand smart contracts to enforce goal-based fund locks, with wallet integration and ALGO-to-fiat price conversion.
-
-**Stack:** PyTeal · Algorand SDK · Node.js · Express · Vite · JavaScript
-
-### [ORBIT Studio — Document & Office Workbench](https://github.com/Kunal9608/PDF-EDITOR)
-
-A browser-based workspace for PDF, Word, spreadsheet, presentation and code files, with editing tools, document conversion and a local-first IndexedDB storage approach.
-
-**Stack:** Python · FastAPI · HTML · CSS · JavaScript · PyMuPDF · IndexedDB
-
-### [Phishing Detection & Prevention — SIH 2025](https://github.com/Kunal9608/SIH-25)
-
-A team project focused on identifying phishing URLs and messages. At the national hackathon stage, my work covered the frontend and the AI/ML detection module as part of a six-member team.
-
-**Recognition:** Smart India Hackathon 2025 — National Finalist
-
-### [Staff Management Web App — Prototype](https://github.com/Kunal9608/STATIONARY-STOCK-MANAGEMENT)
-
-A small static HTML, CSS and JavaScript prototype for signup, profile updates and basic staff / admin views. Listed as a prototype rather than a production inventory platform.
-
----
-
-## GitHub activity
+## 05 / GitHub activity
 
 <div align="center">
 
-<img src="https://ghchart.rshah.org/22c55e/Kunal9608" width="100%" alt="Green GitHub contribution calendar for Kunal9608" />
+<img src="./assets/github-overview.svg" width="100%" alt="Public GitHub repository and language statistics" />
 
-<br/>
-<sub>Contribution calendar · Squares reflect GitHub contribution activity. Private contribution visibility follows GitHub profile settings.</sub>
+<img src="https://ghchart.rshah.org/22c55e/Kunal9608" width="100%" alt="GitHub contribution calendar" />
 
-<br/><br/>
-
-<img src="./assets/github-overview.svg" width="100%" alt="Automatically refreshed public GitHub profile statistics" />
+<sub>Overview refreshed through GitHub Actions using public data. Contribution calendar availability depends on its external provider.</sub>
 
 </div>
 
-<sub>The overview panel is refreshed by GitHub Actions from public profile and repository data. It does not estimate private contribution activity.</sub>
+## 06 / Education & recognition
+
+| Qualification | Institution | Details |
+| :--- | :--- | :--- |
+| **B.Tech — CSE** | Sarala Birla University, Ranchi | 2026–2029 · Lateral entry · Pursuing |
+| **Diploma — CSE** | Sarala Birla University, Ranchi | 2023–2026 · Completed · CGPA 7.58/10 |
+
+**Smart India Hackathon 2025 — National Finalist**  
+Real-Time AI/ML-Based Phishing Detection and Prevention System · [Project repository](https://github.com/Kunal9608/SIH-25)
 
 ---
 
-## Education
-
-**B.Tech — Computer Science & Engineering (Lateral Entry)**  
-Sarala Birla University, Ranchi · 2026–2029 · Pursuing
-
-**Diploma — Computer Science & Engineering**  
-Sarala Birla University, Ranchi · 2023–2026 · CGPA **7.58 / 10**
-
----
-
-## Let's connect
-
-I'm interested in backend and full-stack engineering opportunities, useful collaborations and projects where good engineering practices matter.
-
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-Kunal9608-181717?style=flat-square&logo=github)](https://github.com/Kunal9608)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kunal_Dixit-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/kunal-dixit-b63529291)
-[![Email](https://img.shields.io/badge/Email-Contact-22C55E?style=flat-square&logo=gmail&logoColor=white)](mailto:kunaldixit.2995@gmail.com)
+**Interested in backend / full-stack internships, engineering collaborations and meaningful projects.**
 
-</div>
+[LinkedIn](https://www.linkedin.com/in/kunal-dixit-b63529291) · [Email](mailto:kunaldixit.2995@gmail.com) · [All repositories](https://github.com/Kunal9608?tab=repositories)
 
-<div align="center">
 <sub>Build with intent. Test the edges. Ship with care.</sub>
+
 </div>
