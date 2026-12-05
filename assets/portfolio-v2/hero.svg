@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-label="Kunal Dixit — Backend and Full-Stack Developer"><title>Kunal Dixit — Backend and Full-Stack Developer</title><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#090E20"/><stop offset="1" stop-color="#152744"/></linearGradient><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#9BB6D4" stroke-opacity=".08"/></pattern></defs><rect x="1" y="1" width="1198" height="388" rx="24" fill="url(#bg)" stroke="#304363"/><rect x="2" y="2" width="1196" height="386" rx="23" fill="url(#grid)"/>
+<path d="M36 42H1164" stroke="#2B3C59"/><circle cx="46" cy="28" r="4" fill="#57D5EC"/><circle cx="60" cy="28" r="4" fill="#7295FF"/><circle cx="74" cy="28" r="4" fill="#E7B96A"/>
+<text x="96" y="33" font-family="monospace" font-size="14" font-weight="600" fill="#A6BCD9">KUNAL9608 / ENGINEERING PORTFOLIO</text>
+<text x="48" y="98" font-family="monospace" font-size="19" font-weight="700" fill="#57D5EC">SOFTWARE ENGINEERING  /  INDIA</text>
+<text x="45" y="190" font-family="Arial, Helvetica, sans-serif" font-size="88" font-weight="700" fill="#F3F7FF">Kunal Dixit</text>
+<text x="49" y="239" font-family="Arial, Helvetica, sans-serif" font-size="33" font-weight="600" fill="#ACCAF9">Backend &amp; Full-Stack Developer</text>
+<text x="50" y="283" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#B5C4DA">APIs. Databases. Secure systems. Practical products.</text>
+<rect x="49" y="315" width="337" height="44" rx="22" fill="#14354C" stroke="#30728C"/><circle cx="72" cy="337" r="5" fill="#57D5EC"/><text x="88" y="343" font-family="monospace" font-size="16" font-weight="700" fill="#A9EAF8">B.TECH CSE  ·  SBU RANCHI</text>
+<g transform="translate(840 66)">
+<rect x="0" y="0" width="309" height="270" rx="18" fill="#0C1428" stroke="#435A81"/>
+<text x="21" y="32" font-family="monospace" font-size="15" font-weight="700" fill="#91A9C8">SYSTEM / STACK</text>
+<rect x="23" y="53" width="263" height="47" rx="8" fill="#1C3153" stroke="#7295FF"/><text x="39" y="83" font-family="monospace" font-size="18" font-weight="600" fill="#DDEAFF">01  API  /  FastAPI</text>
+<path d="M154 100V118" stroke="#57D5EC" stroke-width="2"/><path d="m149 113 5 6 5-6" stroke="#57D5EC" fill="none" stroke-width="2"/>
+<rect x="23" y="119" width="263" height="47" rx="8" fill="#153047" stroke="#57D5EC"/><text x="39" y="149" font-family="monospace" font-size="18" font-weight="600" fill="#DDF8FC">02  DATA / PostgreSQL</text>
+<path d="M154 166V184" stroke="#57D5EC" stroke-width="2"/><path d="m149 179 5 6 5-6" stroke="#57D5EC" fill="none" stroke-width="2"/>
+<rect x="23" y="185" width="263" height="47" rx="8" fill="#2B2944" stroke="#C6A1F9"/><text x="39" y="215" font-family="monospace" font-size="18" font-weight="600" fill="#E8DDF9">03  SHIP / Docker</text>
+<text x="23" y="253" font-family="monospace" font-size="12" font-weight="600" fill="#99A9C1">DESIGN  &gt;  BUILD  &gt;  DEPLOY</text>
+</g></svg>
